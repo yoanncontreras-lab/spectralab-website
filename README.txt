@@ -12,7 +12,7 @@ MODIFICATIONS PRINCIPALES
 - Suppression complète de la section abonnement / tarifs / Free & Pro.
 - La bêta mentionne que SpectraLab Pro est inclus gratuitement pendant l'essai.
 - Le formulaire continue d'envoyer les candidatures à :
-  yoann.contreras@proton.me
+  daedalus.staff@proton.me
 
 REMARQUE SUR LES VISUELS
 ------------------------
