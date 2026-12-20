@@ -53,7 +53,7 @@ const translations = {
     social:"YouTube / TikTok / Instagram (facultatif)", message:"Message",
     consent:"J’accepte que mon adresse Gmail soit utilisée uniquement pour l’inscription au test privé Google Play.",
     submit:"Envoyer ma candidature",
-    formnote:"Le formulaire transmet votre candidature à yoann.contreras@proton.me. Lors de la toute première utilisation du service d’envoi, une validation de l’adresse destinataire peut être demandée.",
+    formnote:"Le formulaire transmet votre candidature à daedalus.staff@proton.me. Lors de la toute première utilisation du service d’envoi, une validation de l’adresse destinataire peut être demandée.",
     fallback:"En cas de problème :",
 
     creatorlabel:"CRÉATEURS & ÉQUIPES", creatortitle:"Testez SpectraLab lors d’une vraie enquête.",
@@ -137,7 +137,7 @@ const translations = {
     social:"YouTube / TikTok / Instagram (optional)", message:"Message",
     consent:"I agree that my Gmail address may be used only to add me to the private Google Play test.",
     submit:"Send my application",
-    formnote:"This form sends your application to yoann.contreras@proton.me. The recipient address may need to be verified the first time the form service is used.",
+    formnote:"This form sends your application to daedalus.staff@proton.me. The recipient address may need to be verified the first time the form service is used.",
     fallback:"If the form does not work:",
 
     creatorlabel:"CREATORS & TEAMS", creatortitle:"Test SpectraLab during a real investigation.",
